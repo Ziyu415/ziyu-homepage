@@ -1,0 +1,570 @@
+/* ==========================================================================
+   Ziyu Hu — Personal Academic Homepage
+   Inspired by classic jemdoc minimalism with modern responsive polish
+   ========================================================================== */
+
+:root {
+  --bg-outer: #f0f1f3;
+  --bg-card: #ffffff;
+  --bg-hover: #f7f9fc;
+  --bg-badge: #eef3fa;
+  --text-main: #1f2328;
+  --text-muted: #57606a;
+  --accent: #3d6cb0;
+  --accent-link: #224b8d;
+  --accent-hover: #143366;
+  --border-heading: #c9d1db;
+  --border-subtle: #e5e8ed;
+  --font-serif: Georgia, "Times New Roman", "Songti SC", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --max-width: 920px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-outer);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--text-main);
+  background-color: var(--bg-outer);
+}
+
+a {
+  color: var(--accent-link);
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  border-bottom: 1px dotted var(--accent-hover);
+}
+
+/* ---------- Sticky Top Navigation ---------- */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-sans);
+}
+
+.site-nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 36px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-brand {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.nav-brand:hover {
+  color: var(--accent);
+  border-bottom: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+  color: var(--accent-link);
+  border-bottom: 2px solid var(--accent);
+}
+
+/* ---------- Main Document Sheet ---------- */
+.page-sheet {
+  max-width: var(--max-width);
+  margin: 24px auto 36px;
+  padding: 40px 48px 36px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+}
+
+/* ---------- Section Headings (jemdoc style) ---------- */
+section {
+  scroll-margin-top: 66px;
+  margin-top: 30px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border-heading);
+}
+
+h2 {
+  margin: 0 0 14px;
+  padding-bottom: 6px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border-heading);
+}
+
+h3 {
+  margin: 18px 0 8px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+p {
+  margin: 0 0 12px;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+/* ---------- Hero / Header ---------- */
+.hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin-top: 0;
+}
+
+.hero-avatar-wrap {
+  flex: 0 0 180px;
+}
+
+.hero-avatar {
+  display: block;
+  width: 180px;
+  height: auto;
+  aspect-ratio: 17 / 20;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.hero-info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.hero-affiliations {
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+
+.hero-affiliations .aff-line {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.hero-emails {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 6px;
+  row-gap: 2px;
+}
+
+.hero-emails .email-label {
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.hero-emails .email-sep {
+  color: #b0b8c4;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: var(--font-sans);
+}
+
+.profile-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent-link);
+  background-color: var(--bg-badge);
+  border: 1px solid #d5e1f2;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.profile-pill:hover {
+  background-color: #e1ebf8;
+  border-color: #a9c1e6;
+  color: var(--accent-hover);
+  border-bottom: 1px solid #a9c1e6;
+}
+
+.profile-pill svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+/* ---------- News List ---------- */
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 5px 0;
+}
+
+.news-date {
+  flex: 0 0 86px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.news-text {
+  flex: 1 1 auto;
+}
+
+/* ---------- Publications ---------- */
+.section-note {
+  margin: -4px 0 14px;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text-muted);
+  text-align: left;
+}
+
+.pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pub-item {
+  padding: 11px 12px;
+  margin: 0 -12px 6px;
+  border-radius: 4px;
+  border-left: 3px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.pub-item:hover {
+  background-color: var(--bg-hover);
+  border-left-color: var(--accent);
+}
+
+.pub-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-main);
+  margin-bottom: 3px;
+}
+
+.pub-title a {
+  color: var(--text-main);
+}
+
+.pub-title a:hover {
+  color: var(--accent-link);
+}
+
+.pub-authors {
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: #363c44;
+  margin-bottom: 4px;
+}
+
+.pub-authors .me {
+  font-weight: 700;
+  color: var(--text-main);
+  text-decoration: underline;
+  text-decoration-color: #c2cfe0;
+  text-underline-offset: 2px;
+}
+
+.pub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.pub-venue-badge {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 1px 7px;
+  border-radius: 3px;
+  background-color: var(--bg-badge);
+  color: var(--accent-link);
+  border: 1px solid #d5e1f2;
+  font-style: normal;
+}
+
+.pub-venue-text {
+  font-style: italic;
+}
+
+.pub-links {
+  margin-top: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+}
+
+.pub-links a {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 3px;
+  border: 1px solid #d5dde8;
+  color: var(--accent-link);
+  background-color: #ffffff;
+}
+
+.pub-links a:hover {
+  background-color: var(--bg-badge);
+  border-color: var(--accent);
+}
+
+/* ---------- Experience & Education ---------- */
+.timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.timeline-item {
+  padding: 7px 0;
+  border-bottom: 1px dashed #ebeef2;
+}
+
+.timeline-item:last-child {
+  border-bottom: none;
+}
+
+.timeline-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.timeline-org {
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.timeline-role {
+  color: #363c44;
+}
+
+.timeline-date {
+  flex-shrink: 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.timeline-detail {
+  margin-top: 2px;
+  font-size: 14.2px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ---------- Compact Bullet Lists (Service & Honors) ---------- */
+.clean-list {
+  margin: 6px 0 10px;
+  padding-left: 20px;
+}
+
+.clean-list li {
+  margin-bottom: 6px;
+  line-height: 1.55;
+}
+
+.year-tag {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  margin-top: 38px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.site-footer p {
+  margin: 0;
+  text-align: center;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 720px) {
+  .site-nav-inner {
+    padding: 0 18px;
+    height: auto;
+    min-height: 48px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .nav-links {
+    column-gap: 14px;
+    row-gap: 2px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .page-sheet {
+    margin: 0;
+    padding: 24px 18px 28px;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow-x: hidden;
+  }
+
+  p {
+    text-align: left;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    gap: 20px;
+  }
+
+  .hero-avatar-wrap {
+    flex: 0 0 auto;
+  }
+
+  .hero-avatar {
+    width: 156px;
+  }
+
+  .hero-info {
+    width: 100%;
+  }
+
+  .news-list li {
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 0;
+  }
+
+  .news-date {
+    flex: none;
+  }
+
+  .timeline-head {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .pub-item {
+    margin-left: -8px;
+    margin-right: -8px;
+    padding: 10px 8px;
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .page-sheet {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: 100%;
+  }
+}
