@@ -1,6 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#2c5aa0"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif" font-weight="700"
-        font-size="28" fill="#ffffff" letter-spacing="1">ZH</text>
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Export / Final Logo &#226;&#128;&#148; Synaptic Bridge (ziyuhu.org)" filter="url(#filter0_i_0_1)">
+<rect width="256" height="256" rx="58" fill="url(#paint0_linear_0_1)"/>
+<rect width="256" height="256" rx="58" fill="url(#paint1_radial_0_1)"/>
+<rect x="0.75" y="0.75" width="254.5" height="254.5" rx="57.25" stroke="white" stroke-opacity="0.22" stroke-width="1.5"/>
+<g id="Boolean / Synaptic Bridge Mark" filter="url(#filter1_di_0_1)">
+<path d="M170 122C192.091 122 210 139.909 210 162C210 184.091 192.091 202 170 202C153.859 202 139.952 192.438 133.631 178.671L100.426 186.393C98.4894 193.652 91.8698 199 84 199C74.6112 199 67 191.389 67 182C67 172.611 74.6112 165 84 165C89.1032 165 93.6808 167.249 96.7969 170.81L130.015 163.085C130.005 162.724 130 162.363 130 162C130 156.077 131.287 150.455 133.598 145.397L131.417 143.632C138.585 142.072 143.958 135.711 143.998 128.085L146.188 129.857C152.841 124.921 161.079 122 170 122ZM170 143C159.507 143 151 151.507 151 162C151 172.493 159.507 181 170 181C180.493 181 189 172.493 189 162C189 151.507 180.493 143 170 143ZM86 54C102.141 54 116.047 63.5612 122.368 77.3281L155.573 69.6055C157.51 62.3467 164.131 57 172 57C181.389 57 189 64.6112 189 74C189 83.3888 181.389 91 172 91C166.896 91 162.318 88.7499 159.202 85.1885L125.984 92.9141C125.994 93.2749 126 93.6369 126 94C126 99.9229 124.711 105.545 122.401 110.602L124.582 112.367C117.415 113.927 112.041 120.289 112.001 127.914L109.811 126.142C103.158 131.078 94.9206 134 86 134C63.9086 134 46 116.091 46 94C46 71.9086 63.9086 54 86 54ZM86 75C75.5066 75 67 83.5066 67 94C67 104.493 75.5066 113 86 113C96.4934 113 105 104.493 105 94C105 83.5066 96.4934 75 86 75Z" fill="url(#paint2_linear_0_1)"/>
+</g>
+<g id="Synaptic Signal Spark" filter="url(#filter2_d_0_1)">
+<circle cx="128" cy="128" r="8.5" fill="#93C5FD"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_1" x="0" y="0" width="256" height="258" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_1"/>
+</filter>
+<filter id="filter1_di_0_1" x="36" y="48" width="184" height="168" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0588235 0 0 0 0 0.137255 0 0 0 0 0.258824 0 0 0 0.34 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.5"/>
+<feGaussianBlur stdDeviation="0.75"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_0_1"/>
+</filter>
+<filter id="filter2_d_0_1" x="111.5" y="111.5" width="33" height="33" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="4"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.576471 0 0 0 0 0.772549 0 0 0 0 0.992157 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_1" x1="0" y1="0" x2="182.857" y2="182.857" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4A7CC7"/>
+<stop offset="0.55" stop-color="#2B548E"/>
+<stop offset="1" stop-color="#19345E"/>
+</linearGradient>
+<radialGradient id="paint1_radial_0_1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165.647 180.706) scale(150.588)">
+<stop stop-color="#93C5FD" stop-opacity="0.3"/>
+<stop offset="0.75" stop-color="#19345E" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint2_linear_0_1" x1="128" y1="54" x2="128" y2="202" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#DBEAFE"/>
+</linearGradient>
+</defs>
 </svg>
