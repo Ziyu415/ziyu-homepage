@@ -147,6 +147,60 @@ h2 {
   border-bottom: 1px solid var(--border-heading);
 }
 
+.heading-with-tabs {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.bio-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+}
+
+.bio-tab {
+  appearance: none;
+  border: 1px solid #d5dde8;
+  background-color: #f6f8fb;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 4px 9px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.bio-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent-link);
+}
+
+.bio-tab.is-active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.bio-panel {
+  display: none;
+}
+
+.bio-panel.is-active {
+  display: block;
+}
+
+.bio-panel[lang="zh"] {
+  font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  line-height: 1.75;
+}
+
 h3 {
   margin: 18px 0 8px;
   font-size: 15.5px;

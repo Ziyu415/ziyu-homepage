@@ -83,13 +83,45 @@
 
     <!-- ==================== Biography ==================== -->
     <section id="biography">
-      <h2>Biography</h2>
-      <p>
-        I am a part-time PhD student in the <a href="https://mobilecloud.aalto.fi/" target="_blank" rel="noopener">Mobile Cloud Computing Group (mc²)</a> at <strong>Aalto University</strong> (advised by Prof. Yu Xiao), and currently work as a Research Assistant at <strong>MindLab</strong>, Department of Data Science and Artificial Intelligence, <strong>The Hong Kong Polytechnic University</strong> (PolyU). Previously, I received my M.Sc. degree with honours from Aalto University—including an exchange year at <strong>KTH Royal Institute of Technology</strong> under the N5T Extended Campus Programme—and my B.Eng. in Automation from <strong>Central South University</strong>.
-      </p>
-      <p>
-        My research focuses on <strong>multimodal learning</strong>, <strong>medical foundation models</strong>, and <strong>knowledge distillation</strong>. In particular, I study how generalist medical vision–language models and task-specific specialist models can collaborate and transfer knowledge, and how to evaluate medical foundation models and multimodal agents rigorously enough that reported gains reflect genuine changes in capability. Alongside my published work, I have several manuscripts currently under review at computer vision, multimedia, and knowledge-based systems venues.
-      </p>
+      <h2 class="heading-with-tabs">
+        <span>Biography</span>
+        <span class="bio-tabs" role="tablist" aria-label="Biography format">
+          <button type="button" class="bio-tab is-active" role="tab" aria-selected="true" data-bio="web">Web</button>
+          <button type="button" class="bio-tab" role="tab" aria-selected="false" data-bio="short150">&lt;150</button>
+          <button type="button" class="bio-tab" role="tab" aria-selected="false" data-bio="short100">&lt;100</button>
+          <button type="button" class="bio-tab" role="tab" aria-selected="false" data-bio="zh">中文</button>
+        </span>
+      </h2>
+
+      <div class="bio-panel is-active" data-bio-panel="web" role="tabpanel">
+        <p>
+          I am a part-time PhD student in the <a href="https://mobilecloud.aalto.fi/" target="_blank" rel="noopener">Mobile Cloud Computing Group (mc²)</a> at <strong>Aalto University</strong> (advised by Prof. Yu Xiao), and currently work as a Research Assistant at <strong>MindLab</strong>, Department of Data Science and Artificial Intelligence, <strong>The Hong Kong Polytechnic University</strong> (PolyU). Previously, I received my M.Sc. degree with honours from Aalto University—including an exchange year at <strong>KTH Royal Institute of Technology</strong> under the N5T Extended Campus Programme—and my B.Eng. in Automation from <strong>Central South University</strong>.
+        </p>
+        <p>
+          My research focuses on <strong>multimodal learning</strong>, <strong>medical foundation models</strong>, and <strong>knowledge distillation</strong>. In particular, I study how generalist medical vision–language models and task-specific specialist models can collaborate and transfer knowledge, and how to evaluate medical foundation models and multimodal agents rigorously enough that reported gains reflect genuine changes in capability. Alongside my published work, I have several manuscripts currently under review at computer vision, multimedia, and knowledge-based systems venues.
+        </p>
+      </div>
+
+      <div class="bio-panel" data-bio-panel="short150" role="tabpanel">
+        <p>
+          Ziyu Hu is a part-time PhD student in the Mobile Cloud Computing Group (mc²) at Aalto University, advised by Prof. Yu Xiao, and a Research Assistant at MindLab, Department of Data Science and Artificial Intelligence, The Hong Kong Polytechnic University. He received his M.Sc. degree with honours from Aalto University (with an exchange year at KTH Royal Institute of Technology) and his B.Eng. degree in Automation from Central South University. His research interests include multimodal learning, medical foundation models, knowledge distillation, and rigorous evaluation of vision–language models and multimodal agents. His work has been published in venues such as EMNLP, Knowledge-Based Systems, IJCNN, and ICIC, and he serves as a reviewer for Knowledge-Based Systems.
+        </p>
+      </div>
+
+      <div class="bio-panel" data-bio-panel="short100" role="tabpanel">
+        <p>
+          Ziyu Hu is a part-time PhD student at Aalto University (mc²) and a Research Assistant at MindLab, The Hong Kong Polytechnic University. He holds an M.Sc. with honours from Aalto University (with an exchange year at KTH) and a B.Eng. from Central South University. His research focuses on multimodal learning, medical foundation models, knowledge distillation, and rigorous evaluation of vision–language models. His work has appeared in EMNLP, Knowledge-Based Systems, IJCNN, and ICIC.
+        </p>
+      </div>
+
+      <div class="bio-panel" data-bio-panel="zh" lang="zh" role="tabpanel">
+        <p>
+          胡子宇，现为芬兰<strong>阿尔托大学（Aalto University）</strong>移动云计算课题组（<a href="https://mobilecloud.aalto.fi/" target="_blank" rel="noopener">mc²</a>）在职博士生（导师：Prof. Yu Xiao），同时担任<strong>香港理工大学（PolyU）</strong>数据科学及人工智能学系 MindLab 研究助理。此前于阿尔托大学获荣誉硕士学位（期间通过 N5T 项目赴瑞典<strong>皇家理工学院 KTH</strong> 交换学习一年），本科毕业于<strong>中南大学</strong>自动化专业。
+        </p>
+        <p>
+          主要研究方向为<strong>多模态学习</strong>、<strong>医学基础模型</strong>与<strong>知识蒸馏</strong>，重点关注通用医学视觉-语言模型与专科模型之间的协同学习与知识迁移，以及对医学基础模型和多模态智能体的严谨评测。研究成果发表于 <em>EMNLP</em>、<em>Knowledge-Based Systems</em>、<em>IJCNN</em>、<em>ICIC</em> 等国际会议与期刊，并担任 <em>Knowledge-Based Systems</em> 审稿人。
+        </p>
+      </div>
     </section>
 
     <!-- ==================== News ==================== -->
@@ -101,7 +133,7 @@
           <span class="news-text"><strong>DamageRAG</strong> has been accepted by <em>Knowledge-Based Systems</em>!</span>
         </li>
         <li>
-          <span class="news-date">[2026]</span>
+          <span class="news-date">[Nov 2026]</span>
           <span class="news-text">Invited to serve as a reviewer for <em>Knowledge-Based Systems</em> (KBS).</span>
         </li>
         <li>
@@ -109,12 +141,16 @@
           <span class="news-text">Joined MindLab at The Hong Kong Polytechnic University as a Research Assistant.</span>
         </li>
         <li>
-          <span class="news-date">[2026]</span>
+          <span class="news-date">[Aug 2026]</span>
           <span class="news-text"><strong>Structural Anchor Pruning</strong> has been accepted to <em>EMNLP 2026</em> (Main Conference).</span>
         </li>
         <li>
-          <span class="news-date">[2026]</span>
-          <span class="news-text"><strong>ViL-UNet</strong> and <strong>VisSemRender</strong> have been accepted to <em>IJCNN 2026</em> and <em>ICIC 2026</em>, respectively.</span>
+          <span class="news-date">[May 2026]</span>
+          <span class="news-text"><strong>VisSemRender</strong> has been accepted to <em>ICIC 2026</em>.</span>
+        </li>
+        <li>
+          <span class="news-date">[Mar 2026]</span>
+          <span class="news-text"><strong>ViL-UNet</strong> has been accepted to <em>IJCNN 2026</em>.</span>
         </li>
       </ul>
     </section>
@@ -195,30 +231,12 @@
             <a href="https://doi.org/10.1007/978-981-92-3560-5_32" target="_blank" rel="noopener">DOI</a>
           </div>
         </li>
-
-        <li class="pub-item">
-          <div class="pub-title">
-            <a href="https://doi.org/10.3390/buildings14123731" target="_blank" rel="noopener">
-              Bridge Digital Twin for Practical Bridge Operation and Maintenance by Integrating GIS and BIM
-            </a>
-          </div>
-          <div class="pub-authors">
-            Yang Gao, Guofa Xiong, <span class="me">Ziyu Hu</span>, Chen Chai, Huimin Li
-          </div>
-          <div class="pub-meta">
-            <span class="pub-venue-badge">Buildings 2024</span>
-            <span class="pub-venue-text">Buildings, 14(12): 3731, 2024</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://doi.org/10.3390/buildings14123731" target="_blank" rel="noopener">DOI</a>
-          </div>
-        </li>
       </ul>
     </section>
 
-    <!-- ==================== Experience ==================== -->
+    <!-- ==================== Research Experience ==================== -->
     <section id="experience">
-      <h2>Research &amp; Industry Experience</h2>
+      <h2>Research Experience</h2>
       <ul class="timeline-list">
         <li class="timeline-item">
           <div class="timeline-head">
@@ -249,13 +267,13 @@
         <li class="timeline-item">
           <div class="timeline-head">
             <div>
-              <span class="timeline-org">Viscando AB, Gothenburg, Sweden</span>
-              <span class="timeline-role"> — AI-Sensing Intern (Remote)</span>
+              <span class="timeline-org">KTH Royal Institute of Technology, Stockholm, Sweden</span>
+              <span class="timeline-role"> — Exchange Study (N5T Extended Campus Programme)</span>
             </div>
-            <span class="timeline-date">Oct. 2024 – May 2025</span>
+            <span class="timeline-date">Aug. 2024 – Aug. 2025</span>
           </div>
           <div class="timeline-detail">
-            Automated ergonomic assessment for factory environments combining pose estimation, multi-object tracking, and standards-referenced retrieval.
+            Nordic Five Tech (N5T) extended campus academic exchange in Sweden.
           </div>
         </li>
 
@@ -287,17 +305,7 @@
             <span class="timeline-date">Sep. 2023 – Aug. 2025</span>
           </div>
           <div class="timeline-detail">
-            GPA: 4.29 / 5.00 · Thesis: <em>DiMMA: A Visual-Language Framework for Disaster Analysis and Reporting</em>.
-          </div>
-        </li>
-
-        <li class="timeline-item">
-          <div class="timeline-head">
-            <div>
-              <span class="timeline-org">KTH Royal Institute of Technology</span>
-              <span class="timeline-role"> — Exchange Study (N5T Extended Campus Programme), Stockholm, Sweden</span>
-            </div>
-            <span class="timeline-date">Aug. 2024 – Aug. 2025</span>
+            Thesis: <em>DiMMA: A Visual-Language Framework for Disaster Analysis and Reporting</em>.
           </div>
         </li>
 
@@ -308,9 +316,6 @@
               <span class="timeline-role"> — B.Eng. in Automation, Changsha, China</span>
             </div>
             <span class="timeline-date">Sep. 2018 – Jul. 2022</span>
-          </div>
-          <div class="timeline-detail">
-            GPA: 87.36 / 100.00.
           </div>
         </li>
       </ul>
@@ -339,6 +344,27 @@
     </footer>
 
   </main>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.bio-tab');
+      var panels = document.querySelectorAll('.bio-panel');
+      function activate(key) {
+        tabs.forEach(function (t) {
+          var active = t.getAttribute('data-bio') === key;
+          t.classList.toggle('is-active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('is-active', p.getAttribute('data-bio-panel') === key);
+        });
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { activate(tab.getAttribute('data-bio')); });
+        tab.addEventListener('mouseenter', function () { activate(tab.getAttribute('data-bio')); });
+      });
+    })();
+  </script>
 
 </body>
 </html>
