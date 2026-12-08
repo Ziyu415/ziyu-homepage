@@ -1,0 +1,55 @@
+# Ziyu Hu (胡自逾)
+
+> Personal academic homepage of Ziyu Hu — Ph.D. student in the Mobile Cloud Computing Group (mc²) at Aalto University, and Research Assistant at MINDLab, Department of Data Science and Artificial Intelligence, The Hong Kong Polytechnic University (PolyU).
+
+- Website: https://ziyuhu.org/
+- Google Scholar: https://scholar.google.com/citations?user=5qyHvPUAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0001-3875-2465
+- GitHub: https://github.com/Ziyu415
+- Email: ziyu.hu@aalto.fi / ziyu.hu@polyu.edu.hk / contact@ziyuhu.org
+
+## Affiliation & Mentorship
+
+- **Aalto University** — Part-time Ph.D. Student (Aug. 2026 – Present), [Mobile Cloud Computing Group (mc²)](https://mobilecloud.aalto.fi/), Dept. of Information and Communications Engineering, advised by Prof. Yu Xiao.
+- **The Hong Kong Polytechnic University (PolyU)** — Research Assistant (Sep. 2026 – Present), [MINDLab](https://www.mindlab-ai.com/) (led by Prof. Kay Chen Tan), Dept. of Data Science and Artificial Intelligence, working closely with Dr. Yao Hu and Dr. Rui Liu.
+
+## Research Interests
+
+- Multimodal medical foundation models
+- Collaborative training and inference (generalist–specialist knowledge transfer and co-training)
+- Incorporating clinical perspectives and domain-specific imaging priors into foundation models
+- Efficient multimodal understanding, retrieval-augmented reasoning, and reliable AI systems
+
+## Publications
+
+1. **DamageRAG: Benchmarking and Diagnosing Multi-Hop Retrieval-Augmented Reasoning for Structural Damage Inspection**
+   - Author: Ziyu Hu
+   - Venue: *Knowledge-Based Systems*, Vol. 355, 117231, 2026
+   - DOI: https://doi.org/10.1016/j.knosys.2026.117231
+
+2. **Structural Anchor Pruning: Training-Free Multi-Vector Compression for Visual Document Retrieval**
+   - Authors: Zhuchenyang Liu, Ziyu Hu, Yao Zhang, Yu Xiao
+   - Venue: *EMNLP 2026* (Main Conference)
+   - Paper: https://aclanthology.org/2026.emnlp-main.216/
+   - arXiv: https://arxiv.org/abs/2601.20107
+   - Code: https://github.com/Ryenhails/structural-anchor-pruning
+
+3. **ViL-UNet: Beyond Transformers for 3D Medical Image Segmentation with Vision xLSTM**
+   - Authors: Yong Wu, Wenjun Huang, Ziyu Hu, Yiqi Ma, Pi Fang, Yuechen Yin, Qinghua Zhong
+   - Venue: *2026 International Joint Conference on Neural Networks (IJCNN)*, pp. 1–7, 2026
+   - DOI: https://doi.org/10.1109/IJCNN69854.2026.11729229
+
+4. **VisSemRender: Scaling Multi-Modal Contexts via Visual Token Compression and Semantic Color Encoding**
+   - Authors: Pi Fang, Wenjun Huang, Ziyu Hu, Yong Wu, Yuechen Yin, F. Zhang, N. Zhan, J. Ren, Z. He, R. Chen
+   - Venue: *International Conference on Intelligent Computing (ICIC)*, pp. 394–406, 2026
+   - DOI: https://doi.org/10.1007/978-981-92-3560-5_32
+
+## Education
+
+- **Aalto University** — Ph.D. Student, Espoo, Finland (Aug. 2026 – Present)
+- **Aalto University** — M.Sc. (completed with honours), Espoo, Finland (Sep. 2023 – Aug. 2025; Exchange Study at KTH Royal Institute of Technology, Aug. 2024 – Aug. 2025)
+- **Central South University** — B.Eng. in Automation, Changsha, China (Sep. 2018 – Jul. 2022)
+
+## Academic Service
+
+- Journal Reviewer: *Knowledge-Based Systems* (KBS)
