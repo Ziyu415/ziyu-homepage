@@ -10,7 +10,7 @@
 
 ## Affiliation & Mentorship
 
-- **Aalto University** — Part-time Ph.D. Student (Aug. 2026 – Present), [Mobile Cloud Computing Group (mc²)](https://mobilecloud.aalto.fi/), Dept. of Information and Communications Engineering, advised by Prof. Yu Xiao.
+- **Aalto University** — Part-time Ph.D. Student (Jun. 2026 – Present), [Mobile Cloud Computing Group (mc²)](https://mobilecloud.aalto.fi/), Dept. of Information and Communications Engineering, advised by Prof. Yu Xiao.
 - **The Hong Kong Polytechnic University (PolyU)** — Research Assistant (Sep. 2026 – Present), [MINDLab](https://www.mindlab-ai.com/) (led by Prof. Kay Chen Tan), Dept. of Data Science and Artificial Intelligence, working closely with Dr. Yao Hu and Dr. Rui Liu.
 
 ## Research Interests
@@ -46,7 +46,7 @@
 
 ## Education
 
-- **Aalto University** — Ph.D. Student, Espoo, Finland (Aug. 2026 – Present)
+- **Aalto University** — Ph.D. Student, Espoo, Finland (Jun. 2026 – Present)
 - **Aalto University** — M.Sc. (completed with honours), Espoo, Finland (Sep. 2023 – Aug. 2025; Exchange Study at KTH Royal Institute of Technology, Aug. 2024 – Aug. 2025)
 - **Central South University** — B.Eng. in Automation, Changsha, China (Sep. 2018 – Jul. 2022)
 
