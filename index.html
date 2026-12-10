@@ -449,6 +449,35 @@
       <p class="quote-author" id="quoteAuthor">&mdash; Alan M. Turing (1950)</p>
     </blockquote>
 
+    <!-- ==================== Global Visitor Map ==================== -->
+    <aside class="visitor-map-card" id="visitorMapCard" aria-label="Global Visitor Map">
+      <div class="visitor-map-header">
+        <span class="visitor-map-title" id="statSince">Visitors since Dec 2026</span>
+        <span class="visitor-map-stats">
+          <span>Views <strong id="statViews">—</strong></span>
+          <span>&middot;</span>
+          <span>Visitors <strong id="statVisitors">—</strong></span>
+          <span>&middot;</span>
+          <span>Regions <strong id="statCountries">—</strong></span>
+        </span>
+      </div>
+      <div class="visitor-map-stage">
+        <svg class="visitor-map-svg" id="visitorMapSvg" viewBox="0 0 800 311" role="img" aria-label="World map showing visitor locations">
+          <g class="visitor-map-grid">
+            <line x1="0" y1="71" x2="800" y2="71"/>
+            <line x1="0" y1="182" x2="800" y2="182"/>
+            <line x1="0" y1="249" x2="800" y2="249"/>
+            <line x1="200" y1="0" x2="200" y2="311"/>
+            <line x1="400" y1="0" x2="400" y2="311"/>
+            <line x1="600" y1="0" x2="600" y2="311"/>
+          </g>
+          <path class="visitor-map-land" id="visitorMapLand" d=""/>
+          <g id="visitorMapDots"></g>
+        </svg>
+        <div class="visitor-map-tooltip" id="visitorMapTooltip" role="status" aria-live="polite"></div>
+      </div>
+    </aside>
+
     <!-- ==================== Footer ==================== -->
     <footer class="site-footer">
       <p>&copy; 2026 Ziyu Hu &middot; Last updated December 2026</p>
@@ -531,6 +560,9 @@
       }
     })();
   </script>
+
+  <script src="assets/js/world-path.js" defer></script>
+  <script src="assets/js/visitor-map.js" defer></script>
 
 </body>
 </html>

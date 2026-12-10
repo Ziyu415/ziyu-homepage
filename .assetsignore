@@ -1,5 +1,7 @@
 .git
 .git/**
+src
+src/**
 README.md
 wrangler.jsonc
 .assetsignore

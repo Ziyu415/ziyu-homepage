@@ -583,6 +583,115 @@ p {
   text-align: center;
 }
 
+/* ---------- Minimalist Global Visitor Map ---------- */
+.visitor-map-card {
+  margin: 22px auto 0;
+  max-width: 560px;
+  padding: 14px 16px 12px;
+  background-color: #f9fafc;
+  border: 1px solid #e6ebf2;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+}
+
+.visitor-map-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-bottom: 10px;
+}
+
+.visitor-map-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+}
+
+.visitor-map-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.visitor-map-stats strong {
+  color: var(--accent-link);
+  font-weight: 600;
+}
+
+.visitor-map-stage {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+}
+
+.visitor-map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.visitor-map-grid {
+  stroke: #edf1f7;
+  stroke-width: 0.75;
+  fill: none;
+}
+
+.visitor-map-land {
+  fill: #dde4ee;
+  stroke: #cdd7e5;
+  stroke-width: 0.65;
+  stroke-linejoin: round;
+}
+
+.visitor-pin {
+  cursor: pointer;
+}
+
+.visitor-pin-halo {
+  fill: rgba(61, 108, 176, 0.22);
+  transition: fill 0.15s ease;
+}
+
+.visitor-pin-core {
+  fill: #2b548e;
+  stroke: #ffffff;
+  stroke-width: 1.1;
+  transition: fill 0.15s ease;
+}
+
+.visitor-pin:hover .visitor-pin-halo {
+  fill: rgba(61, 108, 176, 0.38);
+}
+
+.visitor-pin:hover .visitor-pin-core {
+  fill: #1d4ed8;
+}
+
+.visitor-map-tooltip {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -100%);
+  padding: 4px 8px;
+  border-radius: 4px;
+  background-color: rgba(15, 23, 42, 0.92);
+  color: #ffffff;
+  font-size: 11.5px;
+  line-height: 1.3;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  z-index: 5;
+}
+
+.visitor-map-tooltip.is-visible {
+  opacity: 1;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: 22px;

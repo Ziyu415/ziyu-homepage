@@ -1,7 +1,15 @@
 {
   "name": "ziyu-homepage",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "."
-  }
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VISITOR_KV",
+      "id": "fc36162c7e8c42918c17980fd5e11cac"
+    }
+  ]
 }
