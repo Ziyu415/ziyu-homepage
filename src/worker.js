@@ -259,6 +259,10 @@ async function handleVisit(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname === 'www.ziyuhu.org' || url.pathname === '/index.html') {
+      const targetPath = url.pathname === '/index.html' ? '/' : url.pathname;
+      return Response.redirect(`https://ziyuhu.org${targetPath}${url.search}`, 301);
+    }
     if (url.pathname === '/api/visit') {
       if (request.method === 'GET' || request.method === 'POST') {
         return handleVisit(request, env);
